@@ -1,0 +1,20 @@
+{
+  "name": "@uuon/dmension",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "CC0",
+  "description": "Δmension Mathematical Universe - 32 sacred shapes, ERC-20 token system",
+  "main": "./sdk/index.ts",
+  "exports": {
+    ".": "./sdk/index.ts",
+    "./shapes": "./shapes/index.ts",
+    "./contracts": "./contracts/UUON_ERC20_ABI.json"
+  },
+  "scripts": {
+    "dev": "tsx server/index.ts",
+    "publish": "npm publish --access public"
+  },
+  "dependencies": {
+    "typescript": "^5.6.3"
+  }
+}
